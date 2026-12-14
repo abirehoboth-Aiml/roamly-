@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Thoughtfully planned holidays across India and abroad." />
+  <title>Roamly — Holidays across India and abroad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#top" aria-label="Roamly home">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg></span>
+        Roamly
+      </a>
+      <div class="nav-links">
+        <a href="#destinations">Destinations</a>
+        <a href="#why">Why us</a>
+        <a class="phone" href="tel:+919876543210"><span>Call</span> +91 98765 43210</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1800&q=88" alt="Kerala backwaters at sunrise">
+      <div class="wrap hero-content">
+        <div class="eyebrow">Tours & travels · India and abroad</div>
+        <h1>Holidays planned the way you'd plan them yourself.</h1>
+        <p class="hero-copy">From Kerala's backwaters to the Swiss Alps — tell us where you'd like to go and we'll put the whole trip together.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#enquire">Plan my trip <span>↗</span></a>
+          <a class="btn btn-outline" href="#destinations">Explore destinations</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="destinations">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="eyebrow">Destinations</div><h2>Where will you go next?</h2></div>
+          <p class="section-note">Choose a place to begin. We'll shape the route, stays and experiences around the way you like to travel.</p>
+        </div>
+        <div class="grid">
+          <a class="card" href="#enquire" onclick="selectDestination('Kerala')"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=85" alt="Tea plantations in Kerala"><div class="card-info"><div><h3>Kerala</h3><p>Backwaters · hills · beaches</p></div><span class="arrow">↗</span></div></a>
+          <a class="card" href="#enquire" onclick="selectDestination('Rajasthan')"><img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=900&q=85" alt="Rajasthan palace"><div class="card-info"><div><h3>Rajasthan</h3><p>Forts · palaces · deserts</p></div><span class="arrow">↗</span></div></a>
+          <a class="card" href="#enquire" onclick="selectDestination('Ladakh')"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=85" alt="Mountain lake in Ladakh"><div class="card-info"><div><h3>Ladakh</h3><p>Lakes · passes · monasteries</p></div><span class="arrow">↗</span></div></a>
+          <a class="card" href="#enquire" onclick="selectDestination('Bali')"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85" alt="Temple in Bali"><div class="card-info"><div><h3>Bali</h3><p>Temples · rice fields · islands</p></div><span class="arrow">↗</span></div></a>
+          <a class="card" href="#enquire" onclick="selectDestination('Dubai')"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=85" alt="Dubai skyline"><div class="card-info"><div><h3>Dubai</h3><p>City breaks · desert · shopping</p></div><span class="arrow">↗</span></div></a>
+          <a class="card" href="#enquire" onclick="selectDestination('Switzerland')"><img src="https://images.unsplash.com/photo-1527668752968-14dc70a27c95?auto=format&fit=crop&w=900&q=85" alt="Swiss Alps"><div class="card-info"><div><h3>Switzerland</h3><p>Alpine trains · lakes · peaks</p></div><span class="arrow">↗</span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Why travel with us</div><h2>Less arranging. More travelling.</h2></div></div>
+        <div class="features">
+          <article class="feature"><span class="feature-num">01</span><h3>Planned around you</h3><p>Tell us your dates, group and budget. We shape the trip to fit, not the other way round.</p></article>
+          <article class="feature"><span class="feature-num">02</span><h3>Everything in one plan</h3><p>Stays, transport and sightseeing arranged together, with one clear itinerary to follow.</p></article>
+          <article class="feature"><span class="feature-num">03</span><h3>One person to call</h3><p>Stay in touch with the same person from your first enquiry until you're back home.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="enquire" id="enquire">
+      <div class="wrap enquire-layout">
+        <div><div class="eyebrow">Start planning</div><h2>Tell us about your trip.</h2><p>Share a few details and we'll get back to you with a thoughtful plan.</p></div>
+        <form id="trip-form">
+          <input name="name" type="text" placeholder="Your name" required>
+          <input name="phone" type="tel" placeholder="Phone number" required>
+          <select name="destination" id="destination">
+            <option value="">Where do you want to go?</option>
+            <option>Kerala</option><option>Rajasthan</option><option>Ladakh</option><option>Bali</option><option>Dubai</option><option>Switzerland</option><option>Somewhere else</option>
+          </select>
+          <input name="dates" type="text" placeholder="Preferred dates">
+          <textarea class="full" name="message" placeholder="Travellers, budget or anything else you'd like us to know"></textarea>
+          <button class="btn btn-primary full" type="submit">Send enquiry <span>↗</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><a class="brand" href="#top">Roamly</a><p>Holidays across India and abroad · <a href="tel:+919876543210">+91 98765 43210</a></p></div></footer>
+
+  <script>
+    function selectDestination(name) { document.getElementById('destination').value = name; }
+    document.getElementById('trip-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const data = new FormData(event.currentTarget);
+      const text = `Hello, I’d like to plan a trip.%0AName: ${encodeURIComponent(data.get('name'))}%0APhone: ${encodeURIComponent(data.get('phone'))}%0ADestination: ${encodeURIComponent(data.get('destination') || 'Not selected')}%0ADates: ${encodeURIComponent(data.get('dates') || 'Flexible')}%0ANotes: ${encodeURIComponent(data.get('message') || 'None')}`;
+      window.open(`https://wa.me/919876543210?text=${text}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
